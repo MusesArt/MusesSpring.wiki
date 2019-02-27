@@ -21,15 +21,14 @@
     "dataList": [
         {
             "ownerId": 1,
-            "uploadId": null,
+            "uploadId": 1,
             "filterName": "1",
-            "state": null,
             "coverImage": "1",
-            "brushSize": null,
-            "brushIntensity": null,
-            "smooth": null,
+            "brushSize": 1,
+            "brushIntensity": 1,
+            "smooth": 1,
             "publishData": 1551281040000,
-            "schedule": null
+            "vipOnly": false
         }
     ]
 }
