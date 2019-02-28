@@ -5,3 +5,4 @@
 # API指南
 - [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)
   - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)
+  - [addFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#addFilter)
