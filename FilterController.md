@@ -72,3 +72,19 @@
 }
 ```
 
+### deleteFilter
+
+地址：`api/filter/{id}`
+
+方法：`DELETE`
+
+参数：id 待删除滤镜的id
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "删除滤镜成功",
+    "data": null
+}
+```
