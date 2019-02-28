@@ -12,15 +12,15 @@
   - [deletePraiseByCommentIdAndUserId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#deletePraiseByCommentIdAndUserId)【取消给评论点赞】
   - [getCommentInfoByCommodityId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#getCommentInfoByCommodityId)【获取好评中评差评的数量】
 
-- [Address](https://github.com/MusesArt/MusesSpring/wiki/AddressController)
-  - [setDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#setDefaultAddress)
-  - [getDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#getDefaultAddress)
-- [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)
-  - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)
-  - [addFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#addFilter)
-  - [deleteFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#deleteFilter)
-  - [updateFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#updateFilter)
-  - [findFilterById](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFIlterById)
-  - [searchFilters](https://github.com/MusesArt/MusesSpring/wiki/FilterController#searchFilters)
-- [FilterCategory](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController)
-  - [getFilterCategoryList](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController#getFilterCategoryList)
+- [Address](https://github.com/MusesArt/MusesSpring/wiki/AddressController)【地址模块】
+  - [setDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#setDefaultAddress)【设置默认收货地址】
+  - [getDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#getDefaultAddress)【获取默认收货地址】
+- [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)【滤镜模块】
+  - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)【获取滤镜列表】
+  - [addFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#addFilter)【添加滤镜】
+  - [deleteFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#deleteFilter)【删除滤镜】
+  - [updateFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#updateFilter)【更新滤镜】
+  - [findFilterById](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFIlterById)【查看某个滤镜】
+  - [searchFilters](https://github.com/MusesArt/MusesSpring/wiki/FilterController#searchFilters)【搜索滤镜】
+- [FilterCategory](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController)【滤镜分类模块】
+  - [getFilterCategoryList](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController#getFilterCategoryList)【查看全部滤镜类别】
