@@ -51,3 +51,34 @@
     }
 }
 ```
+
+### addComment
+
+地址：`api/comment/`
+
+方法：`POST`
+
+说明：为某个订单商品评论
+
+参数：
+- content 评论内容
+- orderCommodityId 订单商品id
+- star 用户评分
+
+发送数据格式：
+```
+{
+    "content":"测试",
+    "orderCommodityId":1159,
+    "star":5
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "请勿重复评论",
+    "data": null
+}
+```
