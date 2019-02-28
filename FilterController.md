@@ -88,3 +88,29 @@
     "data": null
 }
 ```
+
+### updateFilter
+
+地址：`api/filter/{id}`
+
+方法：`PUT`
+
+参数：id 滤镜id
+
+发送数据格式：
+```
+{
+    "filterName":"测试滤镜123",
+    "coverImage":"test.jpg",
+    "description":"..."
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "更新滤镜成功",
+    "data": null
+}
+```
