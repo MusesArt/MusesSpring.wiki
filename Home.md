@@ -3,6 +3,9 @@
 # 开始
 
 # API指南
+- [Address](https://github.com/MusesArt/MusesSpring/wiki/AddressController)
+  - [setDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#setDefaultAddress)
+  - [getDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#getDefaultAddress)
 - [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)
   - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)
   - [addFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#addFilter)
