@@ -82,3 +82,31 @@
     "data": null
 }
 ```
+
+
+### deleteComment
+
+地址：`api/comment/`
+
+方法：`DELETE`
+
+说明：删除某个订单商品的评论
+
+参数：
+- orderCommodityId 订单商品id
+
+发送数据格式：
+```
+{
+    "orderCommodityId":1159,
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "删除评论成功",
+    "data": null
+}
+```
