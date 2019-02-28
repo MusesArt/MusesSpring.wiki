@@ -114,3 +114,31 @@
     "data": null
 }
 ```
+
+### findFilterById
+
+地址：`api/filter/{id}`
+
+方法：`GET`
+
+参数：id 滤镜id
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "加载成功",
+    "data": {
+        "ownerId": null,
+        "uploadId": null,
+        "filterName": "测试滤镜123",
+        "coverImage": "test.jpg",
+        "brushSize": null,
+        "brushIntensity": null,
+        "smooth": null,
+        "publishData": null,
+        "description": "...",
+        "vipOnly": null
+    }
+}
+```
