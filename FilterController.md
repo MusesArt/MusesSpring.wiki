@@ -142,3 +142,50 @@
     }
 }
 ```
+
+### searchFilters
+
+地址：`api/filter/search`
+
+方法：`POST`
+
+参数：
+```
+Integer size;     // 每页数量
+Integer sortType; // 排序方法（暂时没用）
+Boolean asc;      // 正序倒序（暂时没用）
+String keyword;   // 搜索关键词
+Integer page;     // 第几页
+```
+提交数据格式：
+```
+{
+	"size":10,
+    "page":1,
+    "keyword":"..."
+}
+```
+
+返回数据格式：
+```
+{
+    "currentPage": 1,
+    "pageSize": 10,
+    "pageCount": 1,
+    "totalNum": 1,
+    "dataList": [
+        {
+            "ownerId": null,
+            "uploadId": null,
+            "filterName": "测试滤镜123",
+            "coverImage": "test.jpg",
+            "brushSize": null,
+            "brushIntensity": null,
+            "smooth": null,
+            "publishData": null,
+            "description": "...",
+            "vipOnly": null
+        }
+    ]
+}
+```
