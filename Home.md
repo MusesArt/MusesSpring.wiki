@@ -3,6 +3,15 @@
 # 开始
 
 # API指南
+- [Comment](https://github.com/MusesArt/MusesSpring/wiki/CommentController)
+  - [findCommentByCommodityId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#findCommentByCommodityId)
+  - [addComment](https://github.com/MusesArt/MusesSpring/wiki/CommentController#addComment)
+  - [deleteComment](https://github.com/MusesArt/MusesSpring/wiki/CommentController#deleteComment)
+  - [findCommentByOrderCommodityID](https://github.com/MusesArt/MusesSpring/wiki/CommentController#findCommentByOrderCommodityID)
+  - [addPraiseByCommentIdAndUserId](https://github.com/MusesArt/MusesSpring/wiki/CommentControlleraddPraiseByCommentIdAndUserId#)
+  - [deletePraiseByCommentIdAndUserId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#deletePraiseByCommentIdAndUserId)
+  - [getCommentInfoByCommodityId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#getCommentInfoByCommodityId)
+  - [getCommentWithImageByCommodityId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#getCommentWithImageByCommodityId)
 - [Address](https://github.com/MusesArt/MusesSpring/wiki/AddressController)
   - [setDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#setDefaultAddress)
   - [getDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#getDefaultAddress)
