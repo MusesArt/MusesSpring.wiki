@@ -194,3 +194,28 @@
     "data": null
 }
 ```
+
+### getCommentInfoByCommodityId
+
+地址：`api/comment/{commodityId}/count`
+
+方法：`GET`
+
+说明：获取某商品下评论的统计数据，即好评、差评、中评、带图评的数量
+
+参数：
+- commodityId 商品id
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "获取评论信息成功",
+    "data": {
+        "withImageCount": 26,
+        "goodCount": 58,
+        "middleCount": 1,
+        "badCount": 1
+    }
+}
+```
