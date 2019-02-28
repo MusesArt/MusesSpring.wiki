@@ -86,7 +86,7 @@
 
 ### deleteComment
 
-地址：`api/comment/`
+地址：`api/comment/{orderCommodityId}`
 
 方法：`DELETE`
 
@@ -95,18 +95,43 @@
 参数：
 - orderCommodityId 订单商品id
 
-发送数据格式：
-```
-{
-    "orderCommodityId":1159,
-}
-```
-
 返回数据格式：
 ```
 {
     "code": "OK",
     "message": "删除评论成功",
     "data": null
+}
+```
+
+### findCommentByOrderCommodityId
+
+地址：`api/comment/{orderCommodityId}`
+
+方法：`GET`
+
+说明：获取某个订单商品的评论
+
+参数：
+- orderCommodityId 订单商品id
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "获取评论成功",
+    "data": {
+        "id": 997,
+        "head": "https://s1.ax1x.com/2018/06/22/Pp6Vcn.jpg",
+        "username": "junkong",
+        "date": 1545753600000,
+        "praise": 0,
+        "content": "大师画作，真的就是不太一样，不是美术生，但是看着就是舒心，意境很好，挂在家里很养眼，和家里的装修很配，老公夸我眼光不错，看了这么多家，还是很有用的",
+        "commodityInfo": "颜色分类:春华泛舟白T",
+        "images": [],
+        "star": 5,
+        "orderCommodityId": 1000,
+        "userId": 89
+    }
 }
 ```
