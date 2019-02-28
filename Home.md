@@ -9,3 +9,4 @@
   - [deleteFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#deleteFilter)
   - [updateFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#updateFilter)
   - [findFilterById](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFIlterById)
+  - [searchFilters](https://github.com/MusesArt/MusesSpring/wiki/FilterController#searchFilters)
