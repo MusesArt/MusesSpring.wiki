@@ -3,5 +3,5 @@
 # 开始
 
 # API指南
-- Filter
-  - findFilterList
+- [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)
+  - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)
