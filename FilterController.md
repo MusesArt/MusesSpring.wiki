@@ -1,4 +1,5 @@
 本模块提供与滤镜相关操作的API
+
 ### findFilterList
 地址：`api/filter/{key}/{id}/{page}`
 
@@ -11,7 +12,7 @@
 - id：根据key表示不同的id
 - page：第几页
 
-数据格式：
+返回数据格式：
 ```
 {
     "currentPage": 1,
@@ -31,6 +32,43 @@
             "vipOnly": false
         }
     ]
+}
+```
+
+### addFilter
+
+地址：`api/filter/`
+
+方法：`POST`
+
+参数：
+- ownerId 滤镜创建者的id，即userId
+- uploadId GPU服务器给每个滤镜分配的唯一标识符
+- filterName 滤镜名称
+- coverImage 封面图像
+- brushSize 笔刷大小
+- brushIntensity 笔刷强度
+- smooth 平滑度
+
+发送数据格式：
+```
+{
+    "ownerId":1,
+    "uploadId":2,
+    "filterName":"测试滤镜",
+    "coverImage":"test.jpg",
+    "brushSize":512,
+    "brushIntensity":400,
+    "smooth":200
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "添加滤镜成功",
+    "data": null
 }
 ```
 
