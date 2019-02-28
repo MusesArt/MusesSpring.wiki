@@ -6,3 +6,4 @@
 - [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)
   - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)
   - [addFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#addFilter)
+  - [deleteFilter](https://github.com/MusesArt/MusesSpring/wiki/FilterController#deleteFilter)
