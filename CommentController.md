@@ -135,3 +135,62 @@
     }
 }
 ```
+
+### addPraiseByCommentIdAndUserId
+
+地址：`api/comment/praise`
+
+方法：`POST`
+
+说明：给某个评论点赞
+
+参数：
+- userId 用户id
+- id 评论id
+
+发送数据格式：
+```
+{
+    "userId":97,
+    "id":1104
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "点赞成功",
+    "data": null
+}
+```
+
+
+### deletePraiseByCommentIdAndUserId
+
+地址：`api/comment/praise`
+
+方法：`DELETE`
+
+说明：取消某个评论点赞
+
+参数：
+- userId 用户id
+- id 评论id
+
+发送数据格式：
+```
+{
+    "userId":97,
+    "id":1104
+}
+```
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "取消点赞成功",
+    "data": null
+}
+```
