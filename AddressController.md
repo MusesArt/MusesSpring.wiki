@@ -1,27 +1,3 @@
-### setDefaultAddress
-地址：`api/address/default`
-
-方法：`POST`
-
-说明：设置某用户的某条地址为默认地址
-
-发送数据格式：
-```
-{
-    "userId":3, // 用户id
-    "id":2      // 地址id
-}
-```
-
-返回数据格式：
-```
-{
-    "code": "OK",
-    "message": "设置默认地址成功",
-    "data": null
-}
-```
-
 ### getDefaultAddress
 地址：`api/address/default/{userId}`
 
