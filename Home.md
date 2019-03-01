@@ -13,7 +13,6 @@
   - [getCommentInfoByCommodityId](https://github.com/MusesArt/MusesSpring/wiki/CommentController#getCommentInfoByCommodityId)【获取好评中评差评的数量】
 
 - [Address](https://github.com/MusesArt/MusesSpring/wiki/AddressController)【地址模块】
-  - [setDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#setDefaultAddress)【设置默认收货地址】
   - [getDefaultAddress](https://github.com/MusesArt/MusesSpring/wiki/AddressController#getDefaultAddress)【获取默认收货地址】
 - [Filter](https://github.com/MusesArt/MusesSpring/wiki/FilterController)【滤镜模块】
   - [findFilterList](https://github.com/MusesArt/MusesSpring/wiki/FilterController#findFilterList)【获取滤镜列表】
