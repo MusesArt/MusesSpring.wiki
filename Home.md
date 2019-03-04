@@ -23,5 +23,6 @@
   - [searchFilters](https://github.com/MusesArt/MusesSpring/wiki/FilterController#searchFilters)【搜索滤镜】
 - [FilterCategory](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController)【滤镜分类模块】
   - [getFilterCategoryList](https://github.com/MusesArt/MusesSpring/wiki/FilterCategoryController#getFilterCategoryList)【查看全部滤镜类别】
-- [Python Flask Filter](https://github.com/MusesArt/MusesSpring/wiki/PythonFlaskGPU)【滤镜GPU服务器】
+- [Python Flask](https://github.com/MusesArt/MusesSpring/wiki/PythonFlaskGPU)【滤镜GPU服务器】
   - [transfer](https://github.com/MusesArt/MusesSpring/wiki/PythonFlaskGPU#transfer)【风格迁移】
+- [Python Django](https://github.com/MusesArt/MusesSpring/wiki/PythonDjangoGPU)【滤镜训练GPU服务器】
