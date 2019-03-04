@@ -18,7 +18,5 @@
 
 返回数据格式：
 ```
-{
-    'image': "http://art.deepicecream.com:7004/images/xxxxx.jpg"
-}
+
 ```
