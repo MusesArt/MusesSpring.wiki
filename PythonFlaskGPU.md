@@ -2,8 +2,8 @@
 地址：`http://art.deepiceream:7004/api/transfer`
 
 方法：`POST`
-提交参数：
-- `image_base64`: base64格式图像，分辨率最大为1000*1500
+文件：使用`multipart/form-data`上传图像，名称为`file`
+其它参数：
 - `upload_id`: 滤镜信息中的upload_id
 
 返回数据格式：
