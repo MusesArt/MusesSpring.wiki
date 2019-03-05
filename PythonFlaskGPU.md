@@ -1,5 +1,5 @@
 ### transfer
-地址：`http://art.deepiceream:7004/api/transfer`
+地址：`http://art.deepiceream.com:7004/api/transfer`
 
 方法：`POST`
 文件：使用`multipart/form-data`上传图像，名称为`file`
