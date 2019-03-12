@@ -55,3 +55,25 @@ String orderSN; // 订单号
 }
 ```
 
+### addOrderDirectly
+
+地址：`api/order/addDirectly`
+
+方法：`POST`
+
+提交数据格式：json
+```
+int addressId;      // 地址id
+String parameter;   // 商品参数，逗号分隔
+int commodityId;    // 商品id
+int userId;         // 用户id
+int number;         // 数量
+String message;     // 留言
+String detail;      // 详情
+```
+
+返回数据格式：
+```
+Integer id;
+String orderSN; // 订单号
+```
