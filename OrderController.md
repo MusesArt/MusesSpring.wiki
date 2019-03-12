@@ -16,3 +16,20 @@ Integer userId;
 Integer id;
 String orderSN; // 订单号
 ```
+
+### deleteOrder
+
+地址：`api/order/{orderId}`
+
+方法：`DELETE`
+
+返回数据格式：
+```
+{
+    "code": "OK",
+    "message": "删除成功",
+    "data": null
+}
+```
+
+
