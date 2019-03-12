@@ -1,3 +1,20 @@
+### listOrder
+
+地址：`api/order/list/{user_id}/{status}/{page}`
+
+方法：`GET`
+
+提交参数说明：
+`user_id`：用户id
+`status`：状态码
+    - `-1` 全部
+    - `0` 待付款
+    - `1` 待发货
+    - `2` 待收货
+    - `3` 待评价
+    - `4` 已评价
+`page` 页码
+
 ### addOrder
 
 地址：`api/order/`
