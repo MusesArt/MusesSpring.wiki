@@ -5,15 +5,62 @@
 方法：`GET`
 
 提交参数说明：
-`user_id`：用户id
-`status`：状态码
-    - `-1` 全部
-    - `0` 待付款
-    - `1` 待发货
-    - `2` 待收货
-    - `3` 待评价
-    - `4` 已评价
-`page` 页码
+
+参数：
+- `user_id`：用户id
+- `status`：状态码
+    - `-1`： 全部
+    - `0`： 待付款
+    - `1`： 待发货
+    - `2`： 待收货
+    - `3`： 待评价
+    - `4`： 已评价
+- `page`：页码
+
+返回数据格式：
+```
+{
+    "currentPage": 1,
+    "pageSize": 5,
+    "pageCount": 4,
+    "totalNum": 18,
+    "dataList": [
+        {
+            "id": 1173,
+            "orderSN": "dd0c85c4ad424467bb42fbe77fdf1572",
+            "tradeNo": null,
+            "status": 0,
+            "postScript": null,
+            "orderAmount": 726,
+            "payTime": null,
+            "userId": 122,
+            "address": "address",
+            "orderCommodityModels": [
+                {
+                    "id": 1177,
+                    "number": 1,
+                    "orderId": 1173,
+                    "commodityId": 3,
+                    "price": 248,
+                    "title": "title",
+                    "brief": "brief",
+                    "image": "imageurl"
+                },
+                {
+                    "id": 1178,
+                    "number": 1,
+                    "orderId": 1173,
+                    "commodityId": 15,
+                    "price": 478,
+                    "title": "title",
+                    "brief": "brief",
+                    "image": "imageurl"
+                }
+            ]
+        }
+    ]
+}
+```
 
 ### addOrder
 
