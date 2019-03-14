@@ -19,3 +19,26 @@
 ```
 根据response的HTTP状态判断
 ```
+
+### filter_list
+地址：`http://art.deepicecream.com:7003/api/filter/list?user_id=122`
+
+方法：`GET`
+
+返回数据格式：
+```
+{
+    "status": "OK",
+    "message": "...",
+    "data":[
+        {
+            "id": ...,
+            "style_template": ..., // base64
+            "name": ...,
+            "state": ...,
+            "schedule": ...
+        }
+    ]
+}
+```
+
