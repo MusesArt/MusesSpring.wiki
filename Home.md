@@ -67,3 +67,5 @@
 - [Python Flask](https://github.com/MusesArt/MusesSpring/wiki/PythonFlaskGPU)【滤镜GPU服务器】
   - [transfer](https://github.com/MusesArt/MusesSpring/wiki/PythonFlaskGPU#transfer)【风格迁移】
 - [Python Django](https://github.com/MusesArt/MusesSpring/wiki/PythonDjangoGPU)【滤镜训练GPU服务器】
+  - [create_filter](https://github.com/MusesArt/MusesSpring/wiki/PythonDjangoGPU#create_filter)【新增训练滤镜】
+  - [filter_list](https://github.com/MusesArt/MusesSpring/wiki/PythonDjangoGPU#filter_list)【查询某用户未训练完成滤镜】
