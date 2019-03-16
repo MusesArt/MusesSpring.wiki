@@ -189,3 +189,15 @@ Integer page;     // 第几页
     ]
 }
 ```
+
+### useFilter
+
+地址：`api/filter/use/{upload_id}`
+
+方法：`GET`
+
+返回数据格式：
+```
+{"code":"ERROR","message":"该滤镜不存在","data":null}
+{"code":"OK","message":"使用记录添加成功","data":null}
+```
