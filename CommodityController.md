@@ -16,3 +16,24 @@
     "data": 24
 }
 ```
+
+### getCommodity
+
+地址：`api/commodity/{commodityId}`
+
+方法：`GET`
+
+返回数据格式：
+```
+用postman试试
+```
+
+### deleteCommodity
+地址：`api/commodity/{commodityId}`
+
+方法：`DELETE`
+
+返回数据格式：
+```
+反正就是删掉了
+```
