@@ -8,10 +8,11 @@
 
 - Banner【轮播模块】
   - listBanner【列出所有轮播图】
-- Commodity【商品模块】
-  - getCommoditiesPage【搜索商品】
-  - getCommodity【商品详情信息】
-  - deleteCommodity【删除商品】
+- [Commodity](https://github.com/MusesArt/MusesSpring/wiki/CommodityController)【商品模块】
+  - [getCommoditiesPage](https://github.com/MusesArt/MusesSpring/wiki/CommodityController#getCommoditiesPage)【搜索商品】
+  - [getCommodity](https://github.com/MusesArt/MusesSpring/wiki/CommodityController#getCommodity)【商品详情信息】
+  - [deleteCommodity](https://github.com/MusesArt/MusesSpring/wiki/CommodityController#deleteCommodity)【删除商品】
+  - [addCommodity](https://github.com/MusesArt/MusesSpring/wiki/CommodityController#addCommodity)【添加商品-用于创作页结算】
 - Favorite【收藏模块】
   - addFavCommodity【添加商品至收藏】
   - deleteFavCommodity【移除收藏】
