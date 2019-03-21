@@ -5,7 +5,7 @@
 方法：`POST`
 
 参数：
-- photo 图片文件
+- file 图片文件
 - userId 用户id
 
 返回数据格式：
